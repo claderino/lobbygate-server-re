@@ -161,7 +161,11 @@ bool App::OpenLobbyDChannel() {
     }
     // InitNetwork waits for HelloOk (the shipped daemon answers immediately).
     for (int i = 0; i < 2000 && !helloOk_ && !helloFailed_; ++i) Sleep(1);
-    if (helloOk_) return true;
+    if (helloOk_) {
+        LogWrite(3, L"LobbyGate.cpp", 349, L"[lobbygate], init lobbyd channel ok",
+                 kTag, L"LobbyGate::InitNetwork");
+        return true;
+    }
     LogWrite(0, kChannelFile, 294, L"service not available", L"", L"");
     LogWrite(0, L"LobbyGate.cpp", 345, L"[lobbygate], init lobbyd channel fail",
              kTag, L"LobbyGate::InitNetwork");
@@ -264,8 +268,6 @@ bool LobbyDMgr::PacketHandler(Session* session, Packet* packet) {
                  L"[lobbyd], 0x%.16I64X, %I64d, recv ok, HelloOk, worldCount:%d, enablePcCafeMileage:%s, enablePcCafeMileageDeposit:%s, pcCafeMileageFeverTimeScheduleCount:%d",
                  L"lobbyd", L"LobbyDPacketHandler::HelloOk", session->id, (u64)0,
                  worldCount, L"no", L"no", 0);
-        LogWrite(3, L"LobbyGate.cpp", 349, L"[lobbygate], init lobbyd channel ok",
-                 kTag, L"LobbyGate::InitNetwork");
         if (app_) app_->SetHelloOk(true);
     } else if (cmd == 3) {
         int reason = RawSize(packet) >= 4 ? U16At(Fields(packet), 2) : 0;

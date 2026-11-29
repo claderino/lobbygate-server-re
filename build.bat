@@ -20,7 +20,7 @@ set "CPPFILES="
 for /r "%SRC%" %%f in (*.cpp) do set "CPPFILES=!CPPFILES! "%%f""
 
 echo [build] compiling...
-"%MSVC%\bin\Hostx64\x64\cl.exe" /nologo /c /EHsc /std:c++17 /O2 /W3 /utf-8 /MT /Zc:wchar_t /D_CRT_SECURE_NO_WARNINGS /DUNICODE /D_UNICODE /DNOMINMAX /D_WIN32_WINNT=0x0601 ^
+"%MSVC%\bin\Hostx64\x64\cl.exe" /nologo /Brepro /c /EHsc /std:c++17 /O2 /W3 /utf-8 /MT /Zc:wchar_t /D_CRT_SECURE_NO_WARNINGS /DUNICODE /D_UNICODE /DNOMINMAX /D_WIN32_WINNT=0x0601 ^
   /I"%MSVC%\include" /I"%UCRT%" /I"%UM%" /I"%SHARED%" /I"%SRC%\BloodLib" /I"%SRC%\LobbyGate" ^
   /Fo"%OUT%\\" %CPPFILES%
 if errorlevel 1 ( echo BUILD FAILED & exit /b 1 )
@@ -29,7 +29,7 @@ echo [build] version resource + link...
 for /d %%k in ("C:\Program Files (x86)\Windows Kits\10\bin\10.0.*") do set "KITBIN=%%k"
 "%KITBIN%\x64\rc.exe" /nologo /DUNICODE /D_UNICODE /I"%UCRT%" /I"%UM%" /I"%SHARED%" /I"%MSVC%\include" /fo"%OUT%\version.res" "%SRC%\LobbyGate\version.rc"
 if errorlevel 1 ( echo RC FAILED & exit /b 1 )
-"%MSVC%\bin\Hostx64\x64\link.exe" /nologo /MACHINE:X64 /SUBSYSTEM:CONSOLE /OUT:"%OUT%\LobbyGate.exe" ^
+"%MSVC%\bin\Hostx64\x64\link.exe" /nologo /Brepro /MACHINE:X64 /SUBSYSTEM:CONSOLE /OUT:"%OUT%\LobbyGate.exe" ^
   /MAP:"%OUT%\LobbyGate.map" /LIBPATH:"%MSVC%\lib\x64" /LIBPATH:"%WINLIB%\ucrt\x64" /LIBPATH:"%WINLIB%\um\x64" ^
   "%OUT%\version.res" "%OUT%\*.obj" ws2_32.lib iphlpapi.lib advapi32.lib version.lib user32.lib gdi32.lib shell32.lib shlwapi.lib ole32.lib
 if errorlevel 1 ( echo LINK FAILED & exit /b 1 )

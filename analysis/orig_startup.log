@@ -1,18 +1,18 @@
-2026/11/29-18:50:43.011,Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
-2026/11/29-18:50:43.011,Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
-2026/11/29-18:50:44.024,Port.cpp,648,(debug),[session], created, port-id:2, session-id:200000001, session:0000000002A60000
-2026/11/29-18:50:44.024,Connection.cpp,151,(debug),[session], test, reconnect, this:0000000002A60188, addr:(127.0.0.1:56048)
-2026/11/29-18:50:44.024,Session.cpp,431,(debug),[session], connect to, port id: 2, id:200000001, this:0000000002A60000, ip:127.0.0.1, port:24801
-2026/11/29-18:50:44.024,LobbyDChannel.cpp,114,(debug),[channel], 0x0000000200000001, connect
-2026/11/29-18:50:44.024,LobbyDChannel.cpp,315,(debug),[channel], 0x0000000200000001, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:23900
-2026/11/29-18:50:44.026,ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
-2026/11/29-18:50:44.026,ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:0x0000000200000001, command:2
-2026/11/29-18:50:44.026,LobbyDPacketHandler.cpp,37,(debug),[lobbyd], 0x0000000200000001, 0, enable service
-2026/11/29-18:50:44.026,LobbyDPacketHandler.cpp,152,(debug),[lobbyd], 0x0000000200000001, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
-2026/11/29-18:50:44.026,LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
-2026/11/29-18:50:44.026,ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:0x0000000200000001, command:2
-2026/11/29-18:50:44.294,IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: 200001, max idle time: 70
-2026/11/29-18:50:44.294,LobbyGate.cpp,390,(notice),[lobbygate], init network ok
-2026/11/29-18:50:44.294,LobbyGate.cpp,398,(notice),[lobbygate], ready
-2026/11/29-18:50:44.294,Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: 1313
-2026/11/29-18:50:44.294,IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
+2026/11/29-19:00:36.474,Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+2026/11/29-19:00:36.474,Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+2026/11/29-19:00:37.479,Port.cpp,648,(debug),[session], created, port-id:2, session-id:200000001, session:0000000002500000
+2026/11/29-19:00:37.480,Connection.cpp,151,(debug),[session], test, reconnect, this:0000000002500188, addr:(127.0.0.1:59696)
+2026/11/29-19:00:37.480,Session.cpp,431,(debug),[session], connect to, port id: 2, id:200000001, this:0000000002500000, ip:127.0.0.1, port:24801
+2026/11/29-19:00:37.480,LobbyDChannel.cpp,114,(debug),[channel], 0x0000000200000001, connect
+2026/11/29-19:00:37.480,LobbyDChannel.cpp,315,(debug),[channel], 0x0000000200000001, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:23900
+2026/11/29-19:00:37.488,ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+2026/11/29-19:00:37.488,ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:0x0000000200000001, command:2
+2026/11/29-19:00:37.488,LobbyDPacketHandler.cpp,37,(debug),[lobbyd], 0x0000000200000001, 0, enable service
+2026/11/29-19:00:37.488,LobbyDPacketHandler.cpp,152,(debug),[lobbyd], 0x0000000200000001, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+2026/11/29-19:00:37.488,ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:0x0000000200000001, command:2
+2026/11/29-19:00:37.488,LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+2026/11/29-19:00:37.721,IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: 200001, max idle time: 70
+2026/11/29-19:00:37.721,LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+2026/11/29-19:00:37.721,LobbyGate.cpp,398,(notice),[lobbygate], ready
+2026/11/29-19:00:37.721,Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: 1266
+2026/11/29-19:00:37.721,IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
