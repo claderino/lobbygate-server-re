@@ -1,0 +1,8 @@
+﻿Blade&Soul Lobby Gate
+LobbyGate service 0.0.210.350 / PlatformBinary server 0.0.210.359
+packet lobbygate 50.0
+packet lobby-lobbygate 50.0
+lib xmlreader 13.0
+security cert 6.0
+config contents-rule-client 20.0
+config contents-rule-server 24.1

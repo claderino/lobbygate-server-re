@@ -1,0 +1,51 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<config module='lobbygate'>
+	<!-- ==== path ==== -->
+	<!-- [REQ] full root path -->
+	<option name='root-path' value='0'/>
+	<!-- [REQ] full log path -->
+	<option name='log-path' value='0'/>
+	<!-- [REQ] full config path -->
+	<option name='config-path' value='0'/>
+	<!-- ==== certification ==== -->
+	<!-- [REQ] certification file path -->
+	<option name='cert' value='0'/>
+	<!-- ==== system configuration ==== -->
+	<!-- [OPT] 0 is system recommend -->
+	<option name='worker-thread' value='0'/>
+	<!-- [OPT] 0 is default = 200000 -->
+	<option name='max-client' value='0'/>
+	<!-- [OPT] 0: no dump, 1: minimal dump(default), 2: full dump -->
+	<option name='dump-type' value='0'/>
+	<!-- [OPT] interval of timer(msec) -->
+	<option name='timer-interval' value='0'/>
+	<!-- [OPT] max time of timer(sec) -->
+	<option name='timer-max-time' value='0'/>
+	<!-- [OPT] 0 means no preparance of client session -->
+	<option name='init-client-session-count' value='0'/>
+	<!-- [OPT] client session hash count -->
+	<option name='client-session-hash-count' value='0'/>
+	<!-- [REQ] predefined world id -->
+	<option name='predefined-world-id' value='0'/>
+	<!-- [REQ] client session close timeout(msec). 0 means no timeout -->
+	<option name='client-close-timeout' value='0'/>
+	<!-- ==== network configuration ==== -->
+	<!-- [REQ] lobbygate access port -->
+	<option name='internal-port' value='0'/>
+	<!-- [REQ] client port -->
+	<option name='client-port' value='0'/>
+	<!-- [REQ] lobby daemon ip address -->
+	<option name='lobby-daemon-addr' value='127.0.0.1'/>
+	<!-- [REQ] lobby daemon port -->
+	<option name='lobby-daemon-port' value='0'/>
+	<!-- [REQ] max idle time enable / disable -->
+	<option name='max-idle-time-enable' value='yes'/>
+	<!-- [OPT] disconnect after idle time -->
+	<option name='disconnect-after-idle-time' value='yes'/>
+	<!-- [OPT] max idle time -->
+	<option name='max-idle-time' value='0'/>
+	<!-- [OPT] alert log send address (ip:port) -->
+	<option name='alert-send-address' value='0'/>
+	<!-- [OPT] cooldown시, 유저 접속이 전부 털릴 때 까지의 대기 시간(초) -->
+	<option name='cooldown-complete-delay' value='0'/>
+</config>

@@ -1,0 +1,21 @@
+# Build intermediates
+build/
+**/*.obj
+**/*.pdb
+**/*.exp
+**/*.lib
+**/*.ilk
+**/*.res
+analysis/ghidra_proj/
+
+# Large reproducible analysis artifacts (regenerate with dump_process.py / run_ghidra.ps1)
+analysis/mem/
+analysis/decomp/
+
+# Private copies of the original and generated run directories
+tests/orig_run/
+tests/ours_run/
+__pycache__/
+*.pyc
+*.tmp
+*.dmp

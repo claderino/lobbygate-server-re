@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config module='lobbygate-contents-rule-config'>
+	<!-- [REQ] dummy data (0 ~ 1234) -->
+	<option name='dummy-data' value='123'/>
+
+</config>

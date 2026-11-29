@@ -1,0 +1,31 @@
+﻿file D:\service\LobbyGate\bin\LobbyGate.exe
+sha256 a4e66d9f3715e35061ce34391a047974e4a0312c7bc9e6c601a97edfc1197465
+machine 0x8664 sections 9 timestamp 1497940204 subsystem 3
+entry 0x219465 imagebase 0x140000000 sizeofimage 0x4ec000
+
+sections:
+  .text      vs=0003a02e va=00001000 rawsz=00000000 rawptr=00000000
+  .rdata     vs=000260b2 va=0003c000 rawsz=00000000 rawptr=00000000
+  .data      vs=00002a20 va=00063000 rawsz=00000000 rawptr=00000000
+  .pdata     vs=00003624 va=00066000 rawsz=00000000 rawptr=00000000
+  .tls       vs=000000a1 va=0006a000 rawsz=00000000 rawptr=00000000
+  .bns0      vs=0016497e va=0006b000 rawsz=00000000 rawptr=00000000
+  .bns1      vs=00319eac va=001d0000 rawsz=0031a000 rawptr=00000400
+  .reloc     vs=000000c4 va=004ea000 rawsz=00000200 rawptr=0031a400
+  .rsrc      vs=00000572 va=004eb000 rawsz=00000600 rawptr=0031a600
+
+imports:
+  KERNEL32.dll             ReleaseSRWLockExclusive, AcquireSRWLockExclusive, ReleaseSRWLockShared, InitializeSRWLock, AcquireSRWLockShared, GetCurrentThreadId, WaitForMultipleObjects, SwitchToThread, VirtualQuery, FreeLibrary, HeapAlloc, SetUnhandledExceptionFilter, GetCurrentProcess, CreateDirectoryW, OutputDebugStringW, GetCurrentThread, GetProcessHeap, WriteFile, LoadLibraryW, GetModuleFileNameW, CreateFileW, RaiseException, GetCurrentDirectoryW, GetProcAddress, GetCurrentProcessId, MultiByteToWideChar, CreateIoCompletionPort, GetTickCount, GetConsoleWindow, TerminateProcess, GetTickCount64, SetFilePointer, InitializeCriticalSectionAndSpinCount, VirtualProtect, HeapReAlloc, HeapFree, HeapDestroy, HeapCreate, VirtualAlloc, GetSystemInfo, HeapSetInformation, TerminateThread, GetQueuedCompletionStatus, SetConsoleTextAttribute, WriteConsoleW, GetStdHandle, GetConsoleScreenBufferInfo, SetConsoleCtrlHandler, ConnectNamedPipe, CreateNamedPipeW, ReadFile, GetOverlappedResult, DisconnectNamedPipe, FreeConsole, GetCommandLineW, lstrlenW, InitializeCriticalSection, LeaveCriticalSection, EncodePointer, CloseHandle, SetCurrentDirectoryW, GetLocalTime, Sleep, SetEvent, CreateEventW, ResetEvent, WaitForSingleObject, LocalFree, GetLastError, FormatMessageW, WideCharToMultiByte, DeleteCriticalSection, EnterCriticalSection, DecodePointer, GetSystemTimeAsFileTime, QueryPerformanceCounter, PostQueuedCompletionStatus, UnhandledExceptionFilter, IsDebuggerPresent, RtlVirtualUnwind, RtlLookupFunctionEntry, RtlCaptureContext
+  USER32.dll               GetWindowTextW, SetWindowTextW
+  ADVAPI32.dll             QueryServiceStatus, CreateServiceW, RegisterEventSourceW, ControlService, ReportEventW, RegisterServiceCtrlHandlerW, SetServiceStatus, StartServiceCtrlDispatcherW, DeregisterEventSource, OpenServiceW, OpenSCManagerW, DeleteService, CloseServiceHandle
+  SHELL32.dll              CommandLineToArgvW
+  MSVCP100.dll             ?_Xlength_error@std@@YAXPEBD@Z, ??1_Container_base12@std@@QEAA@XZ, ?_Xout_of_range@std@@YAXPEBD@Z
+  MSVCR100.dll             wprintf, _time64, _localtime64_s, _vswprintf_c_l, _wsplitpath_s, sprintf_s, wcsncat, wcsftime, strftime, strcpy_s, _wcsicmp, _mktime64, _wcsnicmp, srand, exit, isdigit, _beginthreadex, free, malloc, vwprintf, wcsncpy_s, wcscat_s, fopen_s, fread, vswprintf_s, realloc, rand, ?terminate@@YAXXZ, __C_specific_handler, _amsg_exit, __wgetmainargs, _XcptFilter, _exit, _cexit, __winitenv, _initterm, _initterm_e, _configthreadlocale, __setusermatherr, _commode, _fmode, __set_app_type, _unlock, __dllonexit, _lock, _onexit, __crt_debugger_hook, ?_type_info_dtor_internal_method@type_info@@QEAAXXZ, wcsncpy, wcscpy_s, swprintf_s, memmove, _purecall, memcpy, memset, __CxxFrameHandler3, _CxxThrowException, fclose, memcmp
+  SHLWAPI.dll              PathAddBackslashW, PathIsFileSpecW, PathCombineW, PathFindFileNameW, PathRemoveFileSpecW
+  WS2_32.dll               getsockname, htons, WSARecv, gethostbyname, freeaddrinfo, WSAIoctl, gethostname, listen, setsockopt, bind, htonl, WSAStringToAddressW, WSAGetLastError, ntohs, closesocket, inet_ntoa, WSAStartup, WSASocketW, WSACleanup, WSACloseEvent, connect, WSASend, WSAEnumNetworkEvents, WSAEventSelect, socket, getaddrinfo, WSACreateEvent
+  VERSION.dll              GetFileVersionInfoSizeW, VerQueryValueW, GetFileVersionInfoW
+  IPHLPAPI.DLL             GetAdaptersInfo, GetAdaptersAddresses
+  KERNEL32.dll             LocalAlloc, LocalFree, GetModuleFileNameW, GetProcessAffinityMask, SetProcessAffinityMask, SetThreadAffinityMask, Sleep, ExitProcess, FreeLibrary, LoadLibraryA, GetModuleHandleA, GetProcAddress
+  USER32.dll               GetProcessWindowStation, GetUserObjectInformationW
+
+version info:

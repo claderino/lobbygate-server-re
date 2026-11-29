@@ -1,0 +1,330 @@
+﻿INFO  Using log config file: jar:file:/C:/serverside_re/_tools/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1146 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 40 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4165 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\serverside_re\lobbygate\analysis\ghidra
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: C:\serverside_re\lobbygate\analysis\ghidra_proj\proj (HeadlessAnalyzer)  
+INFO  Creating project: C:\serverside_re\lobbygate\analysis\ghidra_proj\proj (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: C:\serverside_re\lobbygate\analysis\ghidra_proj\proj (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\serverside_re\_tools\jdk25\jdk-25.0.5.1+2\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Program Files\Python311\Scripts\, C:\Program Files\Python311\, C:\Program Files\Microsoft MPI\Bin\, C:\Ruby26-x64\bin, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files\Azure Data Studio\bin, C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files\Git\cmd, C:\Program Files\GitHub CLI\, C:\Program Files\nodejs\, C:\Users\Administrator\.cargo\bin, C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps, C:\Users\Administrator\.local\bin, C:\Users\Administrator\.dotnet\tools, C:\Users\Administrator\AppData\Roaming\npm] (ProgramLoader)  
+INFO  TLS callbacks at 0 (TLSDirectory)  
+WARN  Skipping DataDirectory 'IMAGE_DIRECTORY_ENTRY_SECURITY'. RVA outside of image (RVA: 0x34000, Size: 0x2d88). Could be a file-only data directory. (SecurityDataDirectory)  
+INFO  TLS callbacks at 1805fae50 (TLSDirectory)  
+WARN  Invalid or missing function at 1806d902c (ExportDataDirectory)  
+WARN  Invalid or missing function at 1800be728 (ExportDataDirectory)  
+WARN  Skipping DataDirectory 'IMAGE_DIRECTORY_ENTRY_SECURITY'. RVA outside of image (RVA: 0xb000, Size: 0x2798). Could be a file-only data directory. (SecurityDataDirectory)  
+WARN  Invalid or missing function at 18005e0c4 (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe?MD5=5dec4deff320340d35fe983939ce789c...
+------------------------------------------------
+
+Searching 25 paths for library ADVAPI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/advapi32.dll
+Loading file:///C:/Windows/System32/advapi32.dll?MD5=31e8ebe96498d678188381532f6268d9...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library IPHLPAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/IPHLPAPI.DLL
+Loading file:///C:/Windows/System32/IPHLPAPI.DLL?MD5=c84ba8e267d9bd7633f5dd3d54d2ebcb...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\iphlpapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library KERNEL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/kernel32.dll
+Loading file:///C:/Windows/System32/kernel32.dll?MD5=39579cac611929a80110645f5a64ef9a...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library MSVCP100.DLL...
+Loading file:///C:/Windows/System32/msvcp100.dll?MD5=d029339c0f59cf662094eddf8c42b2b5...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp100.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library MSVCR100.DLL...
+Loading file:///C:/Windows/System32/msvcr100.dll?MD5=366fd6f3a451351b5df2d7c4ecf4c73a...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcr100.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library SHELL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shell32.dll
+Loading file:///C:/Windows/System32/shell32.dll?MD5=d3126ddf681af149ba47c212e546532f...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library SHLWAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shlwapi.dll
+Loading file:///C:/Windows/System32/shlwapi.dll?MD5=ffaf52308248b477d930d201591c72cd...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shlwapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library USER32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user32.dll
+Loading file:///C:/Windows/System32/user32.dll?MD5=719cd48e82300337c4444112d1beb3d8...
+[user32.dll]: failed to create WEVTResource at 1800dda70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library VERSION.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/version.dll
+Loading file:///C:/Windows/System32/version.dll?MD5=0793e3f7fad65b159b5f242400bfc140...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\version.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 25 paths for library WS2_32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ws2_32.dll
+Loading file:///C:/Windows/System32/ws2_32.dll?MD5=1fc42b9ef292bd6bc89af23d46f58076...
+[ws2_32.dll]: failed to create WEVTResource at 1800694b8: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\ws2_32.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\user32.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\advapi32.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shell32.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp100.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcr100.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\shlwapi.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\ws2_32.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\version.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\iphlpapi.exports
+Linking the External Programs of 'LobbyGate.exe.mem.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [MSVCP100.DLL] -> not found in project
+  [MSVCR100.DLL] -> not found in project
+  [SHLWAPI.DLL] -> not found in project
+  [WS2_32.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+  [IPHLPAPI.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\serverside_re\_tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\Administrator\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+WARN  Decompiling 7ff72ead6e20, pcode error at 7ffb8a101880: Could not follow disassembly flow into non-existing memory at 7ffb8a101880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6f40, pcode error at 7ffb896c7ca0: Could not follow disassembly flow into non-existing memory at 7ffb896c7ca0 (DecompileCallback)  
+WARN  Decompiling 7ff72eacfe40, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead5970, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead3360, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72eac8300, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6d60, pcode error at 7ffb8a101880: Could not follow disassembly flow into non-existing memory at 7ffb8a101880 (DecompileCallback)  
+WARN  Decompiling 7ff72eadfb60: Unable to read bytes at ram:7ff730ac0000 (DecompileCallback)  
+WARN  Decompiling 7ff72ead89e0, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead8bf0, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72eac15f0, pcode error at 58e65454: Could not follow disassembly flow into non-existing memory at 58e65454 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6ba0, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead84f0, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead9700, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72eadfab0: Unable to read bytes at ram:7ff730ac0000 (DecompileCallback)  
+WARN  Decompiling 7ff72ead46c0, pcode error at 7ffb8af9c1d0: Could not follow disassembly flow into non-existing memory at 7ffb8af9c1d0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead46c0, pcode error at 7ffb8afd45a0: Could not follow disassembly flow into non-existing memory at 7ffb8afd45a0 (DecompileCallback)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+ERROR Could not create Data at address 7ff72eaea160 (DemangledVariable)  
+ERROR Could not create Data at address 7ff72eaea160 (DemangledVariable)  
+ERROR Could not create Data at address 7ff72eaea1a1 (DemangledVariable)  
+ERROR Could not create Data at address 7ff72eaea1a1 (DemangledVariable)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.659 secs
+    Apply Data Archives                        0.212 secs
+    Call Convention ID                         0.019 secs
+    Call-Fixup Installer                       0.028 secs
+    Create Address Tables                      0.833 secs
+    Create Function                            0.047 secs
+    DWARF                                      0.004 secs
+    Data Reference                             0.191 secs
+    Decompiler Switch Analysis                 6.367 secs
+    Demangler Microsoft                        0.044 secs
+    Disassemble Entry Points                   2.833 secs
+    Embedded Media                             0.083 secs
+    External Entry References                  0.000 secs
+    Function ID                                2.359 secs
+    Function Start Search                      0.098 secs
+    Non-Returning Functions - Discovered       0.249 secs
+    Non-Returning Functions - Known            0.008 secs
+    PDB Universal                              0.003 secs
+    Reference                                  0.221 secs
+    Scalar Operand References                  0.949 secs
+    Shared Return Calls                        0.103 secs
+    Source Language Support                    0.002 secs
+    Stack                                      1.950 secs
+    Subroutine References                      0.056 secs
+    Subroutine References - One Time           0.001 secs
+    Variadic Function Signature Override       0.180 secs
+    Windows x86 PE Exception Handling          2.166 secs
+    Windows x86 PE RTTI Analyzer               0.530 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.019 secs
+    WindowsResourceReference                   0.580 secs
+    x86 Constant Reference Analyzer            1.843 secs
+-----------------------------------------------------
+     Total Time   22 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ApplyNames.java 'C:\serverside_re\lobbygate\analysis\functions.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\serverside_re\lobbygate\analysis\ghidra\ApplyNames.java (HeadlessAnalyzer)  
+INFO  ApplyNames.java> ApplyNames: created 0, named 0, failed 1 (GhidraScript)  
+INFO  REPORT: Execute script: ExportDecomp.java 'C:\serverside_re\lobbygate\analysis\decomp' 'C:\serverside_re\lobbygate\analysis\functions.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\serverside_re\lobbygate\analysis\ghidra\ExportDecomp.java (HeadlessAnalyzer)  
+INFO  ExportDecomp.java> decompiled 100 (GhidraScript)  
+WARN  Decompiling 7ff72eac15f0, pcode error at 58e65454: Could not follow disassembly flow into non-existing memory at 58e65454 (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 200 (GhidraScript)  
+WARN  Decompiling 7ff72eac8300, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 300 (GhidraScript)  
+WARN  Decompiling 7ff72eacfe40, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead3360, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead46c0, pcode error at 7ffb8af9c1d0: Could not follow disassembly flow into non-existing memory at 7ffb8af9c1d0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead46c0, pcode error at 7ffb8afd45a0: Could not follow disassembly flow into non-existing memory at 7ffb8afd45a0 (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 400 (GhidraScript)  
+WARN  Decompiling 7ff72ead5970, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6ba0, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6d60, pcode error at 7ffb8a101880: Could not follow disassembly flow into non-existing memory at 7ffb8a101880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6e20, pcode error at 7ffb8a101880: Could not follow disassembly flow into non-existing memory at 7ffb8a101880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead6f40, pcode error at 7ffb896c7ca0: Could not follow disassembly flow into non-existing memory at 7ffb896c7ca0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead84f0, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead89e0, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+WARN  Decompiling 7ff72ead8bf0, pcode error at 7ffb8af8d880: Could not follow disassembly flow into non-existing memory at 7ffb8af8d880 (DecompileCallback)  
+WARN  Decompiling 7ff72ead9700, pcode error at 7ffb8b0545b0: Could not follow disassembly flow into non-existing memory at 7ffb8b0545b0 (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 500 (GhidraScript)  
+WARN  Decompiling 7ff72eadfab0: Unable to read bytes at ram:7ff730ac0000 (DecompileCallback)  
+WARN  Decompiling 7ff72eadfb60: Unable to read bytes at ram:7ff730ac0000 (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 600 (GhidraScript)  
+INFO  ExportDecomp.java> decompiled 700 (GhidraScript)  
+INFO  ExportDecomp.java> decompiled 800 (GhidraScript)  
+INFO  ExportDecomp.java> decompiled 900 (GhidraScript)  
+WARN  Decompiling 7ff72ec7f884, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f89b, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f89c, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f89c, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f89d, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8b4, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8b5, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8b6, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8cd, pcode error at 7ff72ec7f8d2: Unable to resolve constructor at 7ff72ec7f8d2 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8ce, pcode error at 7ff72ec7f8d1: Unable to resolve constructor at 7ff72ec7f8d1 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8cf, pcode error at 7ff730cf3b3c: Could not follow disassembly flow into non-existing memory at 7ff730cf3b3c (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8e6, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8e7, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8e8, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8e8, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8ff, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f8ff, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f900, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f901, pcode error at 7ff72ec7f916: Unable to resolve constructor at 7ff72ec7f916 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f901, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f919, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f91a, pcode error at 7ff72ec7f931: Unable to resolve constructor at 7ff72ec7f931 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f91a, pcode error at 7ff72ec7f8d1: Unable to resolve constructor at 7ff72ec7f8d1 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f91a, pcode error at 7ff72ec7f8b9: Unable to resolve constructor at 7ff72ec7f8b9 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f91a, pcode error at 7ff72ec80000: Unable to resolve constructor at 7ff72ec80000 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f931, pcode error at 7ff72ec7f931: Unable to resolve constructor at 7ff72ec7f931 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f932, pcode error at 7ff72ec7f958: Unable to resolve constructor at 7ff72ec7f958 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f932, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f933, pcode error at 7ff72ec7f935: Unable to resolve constructor at 7ff72ec7f935 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f94a, pcode error at 7ff72ec7f958: Unable to resolve constructor at 7ff72ec7f958 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f94a, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f94b, pcode error at 7ff72ec7f958: Unable to resolve constructor at 7ff72ec7f958 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f94c, pcode error at 7ff72ec7f958: Unable to resolve constructor at 7ff72ec7f958 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f963, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f964, pcode error at 7ff72ec7f96d: Unable to resolve constructor at 7ff72ec7f96d (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f965, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f97c, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ec7f97d, pcode error at 7ff72ec80002: Unable to resolve constructor at 7ff72ec80002 (DecompileCallback)  
+WARN  Decompiling 7ff72ecc9465, pcode error at 7ff7400c8935: Could not follow disassembly flow into non-existing memory at 7ff7400c8935 (DecompileCallback)  
+WARN  Decompiling 7ff72ee54237, pcode error at 7ff72ee5423c: Unable to resolve constructor at 7ff72ee5423c (DecompileCallback)  
+WARN  Decompiling 7ff72ee5443b, pcode error at 7ff72ee5443b: Unable to resolve constructor at 7ff72ee5443b (DecompileCallback)  
+WARN  Decompiling 7ff72ee5461e, pcode error at 7ff72ee54630: Unable to resolve constructor at 7ff72ee54630 (DecompileCallback)  
+WARN  Decompiling 7ff72ee5462a, pcode error at 7ff72ee54635: Unable to resolve constructor at 7ff72ee54635 (DecompileCallback)  
+WARN  Decompiling 7ff72ee54636, pcode error at 8928e96a: Could not follow disassembly flow into non-existing memory at 8928e96a (DecompileCallback)  
+WARN  Decompiling 7ff72ef96384, pcode error at 7ff72ef96356: Unable to resolve constructor at 7ff72ef96356 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9639b, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+INFO  ExportDecomp.java> decompiled 1000 (GhidraScript)  
+WARN  Decompiling 7ff72ef9639c, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+WARN  Decompiling 7ff72ef9639c, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9639d, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+WARN  Decompiling 7ff72ef963b4, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+WARN  Decompiling 7ff72ef963b5, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+WARN  Decompiling 7ff72ef963b6, pcode error at 7ff72ef963ba: Unable to resolve constructor at 7ff72ef963ba (DecompileCallback)  
+WARN  Decompiling 7ff72ef963cd, pcode error at 7ff72ef963d2: Unable to resolve constructor at 7ff72ef963d2 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963ce, pcode error at 7ff78e16a648: Could not follow disassembly flow into non-existing memory at 7ff78e16a648 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963cf, pcode error at 7ff78e16a648: Could not follow disassembly flow into non-existing memory at 7ff78e16a648 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963e6, pcode error at 7ff78ae1b461: Could not follow disassembly flow into non-existing memory at 7ff78ae1b461 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963e7, pcode error at 7ff78ae1b461: Could not follow disassembly flow into non-existing memory at 7ff78ae1b461 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963e8, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef963ff, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96401, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96419, pcode error at 7ff72ef96490: Unable to resolve constructor at 7ff72ef96490 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9641a, pcode error at 7ff72ef96490: Unable to resolve constructor at 7ff72ef96490 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96431, pcode error at 7ff72ef96431: Unable to resolve constructor at 7ff72ef96431 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96432, pcode error at 7ff72ef96490: Unable to resolve constructor at 7ff72ef96490 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96433, pcode error at 7ff72ef9643b: Unable to resolve constructor at 7ff72ef9643b (DecompileCallback)  
+WARN  Decompiling 7ff72ef9644a, pcode error at 7ff72ef96490: Unable to resolve constructor at 7ff72ef96490 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9644b, pcode error at 7ff72ef96458: Unable to resolve constructor at 7ff72ef96458 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9644c, pcode error at 7ff72ef96458: Unable to resolve constructor at 7ff72ef96458 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96463, pcode error at 7ff72ef96490: Unable to resolve constructor at 7ff72ef96490 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96464, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef96465, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9647c, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+WARN  Decompiling 7ff72ef9647d, pcode error at 7ff72ef96489: Unable to resolve constructor at 7ff72ef96489 (DecompileCallback)  
+INFO  ExportDecomp.java> ExportDecomp: wrote 1028 rows to C:\serverside_re\lobbygate\analysis\functions.tsv (GhidraScript)  
+INFO  ExportDecomp.java> ExportDecomp: 1028 functions, 4 failed, 1 modules (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///C:/serverside_re/lobbygate/analysis/mem/LobbyGate.exe.mem.exe (HeadlessAnalyzer)  
+INFO  /LobbyGate.exe.mem.exe: file created (Administrator) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /LobbyGate.exe.mem.exe (proj:/LobbyGate.exe.mem.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

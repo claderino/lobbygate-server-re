@@ -1,0 +1,38 @@
+﻿### C:\serverside_re\lobbygate\analysis\orig_startup.log
+Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+Port.cpp,648,(debug),[session], created, port-id:2, session-id:N, session:PTR
+Connection.cpp,151,(debug),[session], test, reconnect, this:PTR, addr:(127.0.0.1:EPH)
+Session.cpp,431,(debug),[session], connect to, port id: 2, id:N, this:PTR, ip:127.0.0.1, port:PORT
+LobbyDChannel.cpp,114,(debug),[channel], PTR, connect
+LobbyDChannel.cpp,315,(debug),[channel], PTR, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:PORT
+ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:PTR, command:2
+LobbyDPacketHandler.cpp,37,(debug),[lobbyd], PTR, 0, enable service
+LobbyDPacketHandler.cpp,152,(debug),[lobbyd], PTR, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:PTR, command:2
+IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: N, max idle time: 70
+LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+LobbyGate.cpp,398,(notice),[lobbygate], ready
+Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: N
+IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
+### C:\serverside_re\lobbygate\analysis\our_startup.log
+Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+Port.cpp,648,(debug),[session], created, port-id:2, session-id:N, session:PTR
+Connection.cpp,151,(debug),[session], test, reconnect, this:PTR, addr:(127.0.0.1:EPH)
+Session.cpp,431,(debug),[session], connect to, port id: 2, id:N, this:PTR, ip:127.0.0.1, port:PORT
+LobbyDChannel.cpp,114,(debug),[channel], PTR, connect
+LobbyDChannel.cpp,315,(debug),[channel], PTR, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:PORT
+ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:PTR, command:2
+LobbyDPacketHandler.cpp,37,(debug),[lobbyd], PTR, 0, enable service
+LobbyDPacketHandler.cpp,152,(debug),[lobbyd], PTR, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:PTR, command:2
+IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: N, max idle time: 70
+LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+LobbyGate.cpp,398,(notice),[lobbygate], ready
+Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: N
+IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start

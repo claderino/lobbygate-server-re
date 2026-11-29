@@ -1,0 +1,1206 @@
+﻿{
+ "client": [
+  {
+   "i": 0,
+   "hex": "04000000",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 1,
+   "hex": "0800000001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 2,
+   "hex": "0a000000010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 3,
+   "hex": "1400000000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 4,
+   "hex": "04000100",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 5,
+   "hex": "0800010001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 6,
+   "hex": "0a000100010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 7,
+   "hex": "1400010000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 8,
+   "hex": "04000200",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 9,
+   "hex": "0800020001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 10,
+   "hex": "0a000200010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 11,
+   "hex": "1400020000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 12,
+   "hex": "04000300",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 13,
+   "hex": "0800030001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 14,
+   "hex": "0a000300010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 15,
+   "hex": "1400030000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 16,
+   "hex": "04000400",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 17,
+   "hex": "0800040001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 18,
+   "hex": "0a000400010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 19,
+   "hex": "1400040000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 20,
+   "hex": "04000500",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 21,
+   "hex": "0800050001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 22,
+   "hex": "0a000500010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 23,
+   "hex": "1400050000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 24,
+   "hex": "04000600",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 25,
+   "hex": "0800060001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 26,
+   "hex": "0a000600010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 27,
+   "hex": "1400060000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 28,
+   "hex": "04000700",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 29,
+   "hex": "0800070001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 30,
+   "hex": "0a000700010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 31,
+   "hex": "1400070000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 32,
+   "hex": "04000800",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 33,
+   "hex": "0800080001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 34,
+   "hex": "0a000800010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 35,
+   "hex": "1400080000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 36,
+   "hex": "04000900",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 37,
+   "hex": "0800090001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 38,
+   "hex": "0a000900010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 39,
+   "hex": "1400090000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 40,
+   "hex": "04000a00",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 41,
+   "hex": "08000a0001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 42,
+   "hex": "0a000a00010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 43,
+   "hex": "14000a0000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 44,
+   "hex": "04001000",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 45,
+   "hex": "0800100001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 46,
+   "hex": "0a001000010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 47,
+   "hex": "1400100000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 48,
+   "hex": "04001300",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 49,
+   "hex": "0800130001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 50,
+   "hex": "0a001300010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 51,
+   "hex": "1400130000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 52,
+   "hex": "04001400",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 53,
+   "hex": "0800140001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 54,
+   "hex": "0a001400010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 55,
+   "hex": "1400140000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 56,
+   "hex": "04001800",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 57,
+   "hex": "0800180001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 58,
+   "hex": "0a001800010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 59,
+   "hex": "1400180000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 60,
+   "hex": "04001c00",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 61,
+   "hex": "08001c0001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 62,
+   "hex": "0a001c00010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 63,
+   "hex": "14001c0000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 64,
+   "hex": "04001f00",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 65,
+   "hex": "08001f0001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 66,
+   "hex": "0a001f00010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 67,
+   "hex": "14001f0000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 68,
+   "hex": "04002000",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 69,
+   "hex": "0800200001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 70,
+   "hex": "0a002000010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 71,
+   "hex": "1400200000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 72,
+   "hex": "04003200",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 73,
+   "hex": "0800320001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 74,
+   "hex": "0a003200010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 75,
+   "hex": "1400320000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 76,
+   "hex": "04003c00",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 77,
+   "hex": "08003c0001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 78,
+   "hex": "0a003c00010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 79,
+   "hex": "14003c0000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 80,
+   "hex": "04004000",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 81,
+   "hex": "0800400001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 82,
+   "hex": "0a004000010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 83,
+   "hex": "1400400000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 84,
+   "hex": "04004200",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 85,
+   "hex": "0800420001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 86,
+   "hex": "0a004200010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 87,
+   "hex": "1400420000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 88,
+   "hex": "04004800",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 89,
+   "hex": "0800480001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 90,
+   "hex": "0a004800010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 91,
+   "hex": "1400480000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 92,
+   "hex": "04006400",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 93,
+   "hex": "0800640001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 94,
+   "hex": "0a006400010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 95,
+   "hex": "1400640000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  },
+  {
+   "i": 96,
+   "hex": "0400ff00",
+   "len": 4,
+   "reply": ""
+  },
+  {
+   "i": 97,
+   "hex": "0800ff0001003200",
+   "len": 8,
+   "reply": ""
+  },
+  {
+   "i": 98,
+   "hex": "0a00ff00010032000000",
+   "len": 10,
+   "reply": ""
+  },
+  {
+   "i": 99,
+   "hex": "1400ff0000000000000000000000000000000000",
+   "len": 20,
+   "reply": ""
+  }
+ ],
+ "internal": [
+  {
+   "i": 0,
+   "hex": "04000000",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 1,
+   "hex": "0800000001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 2,
+   "hex": "0a000000010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 3,
+   "hex": "1400000000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 4,
+   "hex": "04000100",
+   "len": 4,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 5,
+   "hex": "0800010001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 6,
+   "hex": "0a000100010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 7,
+   "hex": "1400010000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 8,
+   "hex": "04000200",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 9,
+   "hex": "0800020001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 10,
+   "hex": "0a000200010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 11,
+   "hex": "1400020000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 12,
+   "hex": "04000300",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 13,
+   "hex": "0800030001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 14,
+   "hex": "0a000300010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 15,
+   "hex": "1400030000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 16,
+   "hex": "04000400",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 17,
+   "hex": "0800040001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 18,
+   "hex": "0a000400010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 19,
+   "hex": "1400040000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 20,
+   "hex": "04000500",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 21,
+   "hex": "0800050001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 22,
+   "hex": "0a000500010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 23,
+   "hex": "1400050000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 24,
+   "hex": "04000600",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 25,
+   "hex": "0800060001003200",
+   "len": 8,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 26,
+   "hex": "0a000600010032000000",
+   "len": 10,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 27,
+   "hex": "1400060000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 28,
+   "hex": "04000700",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 29,
+   "hex": "0800070001003200",
+   "len": 8,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 30,
+   "hex": "0a000700010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 31,
+   "hex": "1400070000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 32,
+   "hex": "04000800",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 33,
+   "hex": "0800080001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 34,
+   "hex": "0a000800010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 35,
+   "hex": "1400080000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 36,
+   "hex": "04000900",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 37,
+   "hex": "0800090001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 38,
+   "hex": "0a000900010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 39,
+   "hex": "1400090000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 40,
+   "hex": "04000a00",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 41,
+   "hex": "08000a0001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 42,
+   "hex": "0a000a00010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 43,
+   "hex": "14000a0000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 44,
+   "hex": "04001000",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 45,
+   "hex": "0800100001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 46,
+   "hex": "0a001000010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 47,
+   "hex": "1400100000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 48,
+   "hex": "04001300",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 49,
+   "hex": "0800130001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 50,
+   "hex": "0a001300010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 51,
+   "hex": "1400130000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 52,
+   "hex": "04001400",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 53,
+   "hex": "0800140001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 54,
+   "hex": "0a001400010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 55,
+   "hex": "1400140000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 56,
+   "hex": "04001800",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 57,
+   "hex": "0800180001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 58,
+   "hex": "0a001800010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 59,
+   "hex": "1400180000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 60,
+   "hex": "04001c00",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 61,
+   "hex": "08001c0001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 62,
+   "hex": "0a001c00010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 63,
+   "hex": "14001c0000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 64,
+   "hex": "04001f00",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 65,
+   "hex": "08001f0001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 66,
+   "hex": "0a001f00010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 67,
+   "hex": "14001f0000000000000000000000000000000000",
+   "len": 20,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 68,
+   "hex": "04002000",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 69,
+   "hex": "0800200001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 70,
+   "hex": "0a002000010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 71,
+   "hex": "1400200000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 72,
+   "hex": "04003200",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 73,
+   "hex": "0800320001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 74,
+   "hex": "0a003200010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 75,
+   "hex": "1400320000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 76,
+   "hex": "04003c00",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 77,
+   "hex": "08003c0001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 78,
+   "hex": "0a003c00010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 79,
+   "hex": "14003c0000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 80,
+   "hex": "04004000",
+   "len": 4,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 81,
+   "hex": "0800400001003200",
+   "len": 8,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 82,
+   "hex": "0a004000010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 83,
+   "hex": "1400400000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 84,
+   "hex": "04004200",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 85,
+   "hex": "0800420001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 86,
+   "hex": "0a004200010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 87,
+   "hex": "1400420000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 88,
+   "hex": "04004800",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 89,
+   "hex": "0800480001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 90,
+   "hex": "0a004800010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 91,
+   "hex": "1400480000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 92,
+   "hex": "04006400",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 93,
+   "hex": "0800640001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 94,
+   "hex": "0a006400010032000000",
+   "len": 10,
+   "error": "ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None)"
+  },
+  {
+   "i": 95,
+   "hex": "1400640000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 96,
+   "hex": "0400ff00",
+   "len": 4,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 97,
+   "hex": "0800ff0001003200",
+   "len": 8,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 98,
+   "hex": "0a00ff00010032000000",
+   "len": 10,
+   "error": "TimeoutError('timed out')"
+  },
+  {
+   "i": 99,
+   "hex": "1400ff0000000000000000000000000000000000",
+   "len": 20,
+   "error": "TimeoutError('timed out')"
+  }
+ ]
+}
