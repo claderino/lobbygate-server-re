@@ -7,6 +7,8 @@ build/
 **/*.ilk
 **/*.res
 analysis/ghidra_proj/
+analysis/ggauth_proj/
+analysis/ggauth/*.dll
 
 # Large reproducible analysis artifacts (regenerate with dump_process.py / run_ghidra.ps1)
 analysis/mem/
