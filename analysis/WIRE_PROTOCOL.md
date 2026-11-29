@@ -37,9 +37,19 @@ size = (header & 0x3fff)            if (header >> 14) == 0
 ```
 
 Before the cmd=1 hello completes, mode 0 (`plain`) is rejected with
-`Handshake decrypt failed, code 'plain' not acceptable`; after the session crypt is
-installed, the mode nibble must be 8..11. The decrypted packet is
-`[u16 size][u16 cmd][fields...]`.
+`Handshake decrypt failed, code 'plain' not acceptable`; all other frames go through
+`HandshakePacketCrypt::Decrypt` (RVA 0x2C710), which requires the mode nibble to be 4.
+A wrong nibble returns error-code 7, and a mode-4 frame with malformed RSA-OAEP
+ciphertext returns error-code 13. After the session crypt is installed, the mode
+nibble must be 8..11. The decrypted packet is `[u16 size][u16 cmd][fields...]`.
+
+The crypto is compiled into `LobbyGate.exe` itself, not into the GameGuard DLLs:
+RTTI/vtables recovered from the unpacked image include `RsaPublic` (vtable RVA 0x59868),
+`RsaPrivate` (0x598B8), `OaepEncoder` (0x59A08), `Ripemd128` (0x59AA0), `Aes128`
+(0x59928) and `Blowfish` (0x59A58). The 264-byte RSA private-key blob is at RVA
+0x45770: `u32 128 || n(128) || u32 128 || d(128)`, and the public exponent is
+0x10001 (RsaPublic constructor, RVA 0x2DD80). `HandshakePacketCrypt::Decrypt` calls
+`RsaPrivate` slot 7 (RVA 0x2E010) on the 128-byte ciphertext.
 
 The cmd=1 hello decomposes with format `hhb` — command, `u16 version (=50)`, `u16
 byte-count + handshake bytes`. Invalid versions log

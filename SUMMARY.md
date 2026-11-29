@@ -73,12 +73,16 @@ mode (framework behaviour identical to the original).
 
 ## Scope decision
 
-The shipped client protocol adds an encrypted handshake layer whose cipher objects are
-implemented in the external GameGuard DLLs (`ncguardserver64.dll`, `ggauth64_53.dll`).
-Those algorithms are not reproducible from the PE imports alone; the reconstruction
-implements the plain framing and the command handlers, and the release ships the original
-DLLs unchanged. See `analysis/verification.md` for the exact boundaries of what was
-compared.
+The client protocol's cipher objects are compiled into `LobbyGate.exe` itself (RTTI:
+`RsaPublic`/`RsaPrivate`/`OaepEncoder`/`Ripemd128`/`Aes128`/`Blowfish`), not into the
+GameGuard DLLs — decompiling `ggauth64_53.dll` showed it only offers
+`InitCSAuth3`/`DecryptHackData`, unrelated to the packet cipher. The reconstruction now
+implements the client frame path (outer mode/size word, plain-mode rejection, mode-4
+handshake dispatch, error records) and reproduces the original's rejection behavior
+byte-for-byte; the RSA-OAEP key agreement and the AES/Blowfish session cipher are not
+implemented, so a valid encrypted client session cannot yet complete. The release ships
+the original DLLs unchanged. See `analysis/verification.md` and
+`analysis/WIRE_PROTOCOL.md` for the exact boundaries.
 
 ## Safety
 

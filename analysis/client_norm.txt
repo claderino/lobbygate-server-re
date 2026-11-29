@@ -1,0 +1,197 @@
+﻿### C:\serverside_re\lobbygate\analysis\client_orig.log
+Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+Port.cpp,648,(debug),[session], created, port-id:2, session-id:N, session:PTR
+Session.cpp,431,(debug),[session], connect to, port id: 2, id:N, this:PTR, ip:127.0.0.1, port:PORT
+LobbyDChannel.cpp,114,(debug),[channel], PTR, connect
+LobbyDChannel.cpp,315,(debug),[channel], PTR, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:PORT
+ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:PTR, command:2
+LobbyDPacketHandler.cpp,37,(debug),[lobbyd], PTR, 0, enable service
+LobbyDPacketHandler.cpp,152,(debug),[lobbyd], PTR, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:PTR, command:2
+IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: N, max idle time: 70
+LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+LobbyGate.cpp,398,(notice),[lobbygate], ready
+Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: N
+IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:10000000a, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:10000000a, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(10000000A), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:10000000a, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:10000000a, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:10000000a, session:PTR
+### C:\serverside_re\lobbygate\analysis\client_ours.log
+Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+Port.cpp,648,(debug),[session], created, port-id:2, session-id:N, session:PTR
+Connection.cpp,151,(debug),[session], test, reconnect, this:PTR, addr:(127.0.0.1:EPH)
+Session.cpp,431,(debug),[session], connect to, port id: 2, id:N, this:PTR, ip:127.0.0.1, port:PORT
+LobbyDChannel.cpp,114,(debug),[channel], PTR, connect
+LobbyDChannel.cpp,315,(debug),[channel], PTR, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:PORT
+ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:PTR, command:2
+LobbyDPacketHandler.cpp,37,(debug),[lobbyd], PTR, 0, enable service
+LobbyDPacketHandler.cpp,152,(debug),[lobbyd], PTR, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:PTR, command:2
+LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: N, max idle time: 70
+LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+LobbyGate.cpp,398,(notice),[lobbygate], ready
+Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: N
+IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(N), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:N, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:N, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,139,(error),Session(N), Handshake decrypt failed, code 'plain' not acceptable
+Session.cpp,771,(debug),[session], handle packet failed, id:N, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:N, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:N, session:PTR
+Port.cpp,648,(debug),[session], created, port-id:1, session-id:10000000a, session:PTR
+Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:10000000a, this:PTR, ip:127.0.0.1, port:EPH, socket:PTR
+PacketBufferHandler.cpp,156,(error),Session(10000000A), Handshake decrypt failed, error-code:7
+Session.cpp,771,(debug),[session], handle packet failed, id:10000000a, this:PTR
+IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+Client.cpp,994,(debug),[client session handler], OnClose; not authed session:PTR, gateKey:HEX
+Session.cpp,689,(debug),[session], close called; remove session, id:10000000a, this:PTR, state:0
+Port.cpp,476,(debug),[session], removed, port-id:1, session-id:10000000a, session:PTR

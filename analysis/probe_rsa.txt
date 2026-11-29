@@ -1,0 +1,11 @@
+﻿n bits 1022 d bits 1023
+textbook-e65537          reply=
+textbook-e232            reply=
+textbook-e3              reply=
+textbook-e17             reply=
+pkcs15-zero-e65537       reply=
+pkcs15-ff-e65537         reply=
+pkcs15-a5-e65537         reply=
+pkcs15-zero-e232         reply=
+pkcs15-ff-e232           reply=
+pkcs15-a5-e232           reply=

@@ -13,7 +13,7 @@ client 13900, internal 23900, lobby-daemon 24801, alert 22122, worker-thread=1, 
 | LobbyDaemon hello on wire | `0a000100010032005c5d` (len=10, cmd=1, wid=1, ver=50, port=23900) | same (captured in `tests/orig_run/lobbyd_capture.log` for both runs) | match |
 | HelloOk parsing | `worldCount:1, enablePcCafeMileage:no, …` | same | match |
 | Listening ports while ready | 13900 (client only; internal 23900 is advertised, not bound) | 13900 | match |
-| Client hello (plain framing) | encrypted handshake required | `06 00 01 00 32 00` → `04 00 02 00` | reconstruction-only (see scope) |
+| Client frame rejection | plain → `PacketBufferHandler.cpp,139`; mode≠4 → `,156` error 7; mode 4 bad ciphertext → `,156` error 13 | identical records and session teardown | `tests/diff_client.ps1`: all client-port error/teardown lines identical; only startup scheduling races remain |
 | `config/*.xml` in release | production bytes | byte-identical copies | match |
 
 Normalization removes only timestamp prefixes, raw pointer values, session ids, ephemeral

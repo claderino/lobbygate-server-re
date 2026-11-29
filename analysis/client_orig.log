@@ -1,0 +1,97 @@
+2026/11/29-19:17:49.551,Daemon.cpp,483,(debug),[lobbygate], Starting, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, desc: Blade&Soul Lobby Gate
+2026/11/29-19:17:49.551,Daemon.cpp,484,(debug),[lobbygate], Network Configuration, daemon: Blade&Soul Lobby Gate, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+2026/11/29-19:17:50.562,Port.cpp,648,(debug),[session], created, port-id:2, session-id:200000001, session:0000000002FC0000
+2026/11/29-19:17:50.563,Session.cpp,431,(debug),[session], connect to, port id: 2, id:200000001, this:0000000002FC0000, ip:127.0.0.1, port:24801
+2026/11/29-19:17:50.563,LobbyDChannel.cpp,114,(debug),[channel], 0x0000000200000001, connect
+2026/11/29-19:17:50.563,LobbyDChannel.cpp,315,(debug),[channel], 0x0000000200000001, send, cmd:1, gate-wid:1, lobbylobbygatepacket-version:50, internal-port:23900
+2026/11/29-19:17:50.564,ThreadFreePacketPump.cpp,244,(debug),[packet-pump], post, 1
+2026/11/29-19:17:50.564,ThreadFreePacketPump.cpp,138,(debug),[packet-pump], handle start, 1, session:0x0000000200000001, command:2
+2026/11/29-19:17:50.564,LobbyDPacketHandler.cpp,37,(debug),[lobbyd], 0x0000000200000001, 0, enable service
+2026/11/29-19:17:50.564,LobbyDPacketHandler.cpp,152,(debug),[lobbyd], 0x0000000200000001, 0, recv ok, HelloOk, worldCount:1, enablePcCafeMileage:no, enablePcCafeMileageDeposit:no, pcCafeMileageFeverTimeScheduleCount:0
+2026/11/29-19:17:50.564,LobbyGate.cpp,349,(notice),[lobbygate], init lobbyd channel ok
+2026/11/29-19:17:50.564,ThreadFreePacketPump.cpp,144,(debug),[packet-pump], handle end, 1, session:0x0000000200000001, command:2
+2026/11/29-19:17:50.797,IdleWatcher.cpp,70,(debug),[idlewatcher], idle state table created, port: 1, max count: 200001, max idle time: 70
+2026/11/29-19:17:50.797,LobbyGate.cpp,390,(notice),[lobbygate], init network ok
+2026/11/29-19:17:50.797,LobbyGate.cpp,398,(notice),[lobbygate], ready
+2026/11/29-19:17:50.797,Daemon.cpp,530,(debug),[lobbygate], start, daemon: Blade&Soul Lobby Gate, version: 0.0.210.350, loading time: 1266
+2026/11/29-19:17:50.797,IdleWatcher.cpp,226,(debug),[idlewatcher], idle watcher start
+2026/11/29-19:17:52.507,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000001, session:0000000003060000
+2026/11/29-19:17:52.507,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000001, this:0000000003060000, ip:127.0.0.1, port:65221, socket:000000000000049C
+2026/11/29-19:17:52.507,PacketBufferHandler.cpp,139,(error),Session(100000001), Handshake decrypt failed, code 'plain' not acceptable
+2026/11/29-19:17:52.507,Session.cpp,771,(debug),[session], handle packet failed, id:100000001, this:0000000003060000
+2026/11/29-19:17:52.507,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.507,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000001, gateKey:0x0
+2026/11/29-19:17:52.507,Session.cpp,689,(debug),[session], close called; remove session, id:100000001, this:0000000003060000, state:0
+2026/11/29-19:17:52.507,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000001, session:0000000003060000
+2026/11/29-19:17:52.508,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000002, session:0000000003062000
+2026/11/29-19:17:52.508,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000002, this:0000000003062000, ip:127.0.0.1, port:65222, socket:00000000000004C4
+2026/11/29-19:17:52.524,PacketBufferHandler.cpp,156,(error),Session(100000002), Handshake decrypt failed, error-code:7
+2026/11/29-19:17:52.524,Session.cpp,771,(debug),[session], handle packet failed, id:100000002, this:0000000003062000
+2026/11/29-19:17:52.524,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.524,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000002, gateKey:0x0
+2026/11/29-19:17:52.524,Session.cpp,689,(debug),[session], close called; remove session, id:100000002, this:0000000003062000, state:0
+2026/11/29-19:17:52.524,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000002, session:0000000003062000
+2026/11/29-19:17:52.524,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000003, session:0000000003064000
+2026/11/29-19:17:52.524,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000003, this:0000000003064000, ip:127.0.0.1, port:65223, socket:00000000000004C8
+2026/11/29-19:17:52.524,PacketBufferHandler.cpp,139,(error),Session(100000003), Handshake decrypt failed, code 'plain' not acceptable
+2026/11/29-19:17:52.524,Session.cpp,771,(debug),[session], handle packet failed, id:100000003, this:0000000003064000
+2026/11/29-19:17:52.524,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.524,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000003, gateKey:0x0
+2026/11/29-19:17:52.524,Session.cpp,689,(debug),[session], close called; remove session, id:100000003, this:0000000003064000, state:0
+2026/11/29-19:17:52.524,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000003, session:0000000003064000
+2026/11/29-19:17:52.524,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000004, session:0000000003066000
+2026/11/29-19:17:52.524,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000004, this:0000000003066000, ip:127.0.0.1, port:65224, socket:00000000000004CC
+2026/11/29-19:17:52.540,PacketBufferHandler.cpp,156,(error),Session(100000004), Handshake decrypt failed, error-code:7
+2026/11/29-19:17:52.540,Session.cpp,771,(debug),[session], handle packet failed, id:100000004, this:0000000003066000
+2026/11/29-19:17:52.540,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.540,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000004, gateKey:0x0
+2026/11/29-19:17:52.540,Session.cpp,689,(debug),[session], close called; remove session, id:100000004, this:0000000003066000, state:0
+2026/11/29-19:17:52.540,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000004, session:0000000003066000
+2026/11/29-19:17:52.540,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000005, session:0000000003068000
+2026/11/29-19:17:52.540,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000005, this:0000000003068000, ip:127.0.0.1, port:65225, socket:00000000000004D0
+2026/11/29-19:17:52.540,PacketBufferHandler.cpp,139,(error),Session(100000005), Handshake decrypt failed, code 'plain' not acceptable
+2026/11/29-19:17:52.540,Session.cpp,771,(debug),[session], handle packet failed, id:100000005, this:0000000003068000
+2026/11/29-19:17:52.540,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.540,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000005, gateKey:0x0
+2026/11/29-19:17:52.540,Session.cpp,689,(debug),[session], close called; remove session, id:100000005, this:0000000003068000, state:0
+2026/11/29-19:17:52.540,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000005, session:0000000003068000
+2026/11/29-19:17:52.540,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000006, session:000000000306A000
+2026/11/29-19:17:52.540,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000006, this:000000000306A000, ip:127.0.0.1, port:65226, socket:000000000000049C
+2026/11/29-19:17:52.555,PacketBufferHandler.cpp,156,(error),Session(100000006), Handshake decrypt failed, error-code:7
+2026/11/29-19:17:52.555,Session.cpp,771,(debug),[session], handle packet failed, id:100000006, this:000000000306A000
+2026/11/29-19:17:52.555,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.555,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000006, gateKey:0x0
+2026/11/29-19:17:52.555,Session.cpp,689,(debug),[session], close called; remove session, id:100000006, this:000000000306A000, state:0
+2026/11/29-19:17:52.555,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000006, session:000000000306A000
+2026/11/29-19:17:52.556,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000007, session:000000000306C000
+2026/11/29-19:17:52.556,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000007, this:000000000306C000, ip:127.0.0.1, port:65227, socket:00000000000004C8
+2026/11/29-19:17:52.571,PacketBufferHandler.cpp,139,(error),Session(100000007), Handshake decrypt failed, code 'plain' not acceptable
+2026/11/29-19:17:52.571,Session.cpp,771,(debug),[session], handle packet failed, id:100000007, this:000000000306C000
+2026/11/29-19:17:52.571,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.571,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000007, gateKey:0x0
+2026/11/29-19:17:52.571,Session.cpp,689,(debug),[session], close called; remove session, id:100000007, this:000000000306C000, state:0
+2026/11/29-19:17:52.571,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000007, session:000000000306C000
+2026/11/29-19:17:52.571,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000008, session:000000000306E000
+2026/11/29-19:17:52.571,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000008, this:000000000306E000, ip:127.0.0.1, port:65228, socket:000000000000049C
+2026/11/29-19:17:52.571,PacketBufferHandler.cpp,156,(error),Session(100000008), Handshake decrypt failed, error-code:7
+2026/11/29-19:17:52.571,Session.cpp,771,(debug),[session], handle packet failed, id:100000008, this:000000000306E000
+2026/11/29-19:17:52.571,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.571,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000008, gateKey:0x0
+2026/11/29-19:17:52.571,Session.cpp,689,(debug),[session], close called; remove session, id:100000008, this:000000000306E000, state:0
+2026/11/29-19:17:52.571,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000008, session:000000000306E000
+2026/11/29-19:17:52.571,Port.cpp,648,(debug),[session], created, port-id:1, session-id:100000009, session:0000000003070000
+2026/11/29-19:17:52.571,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:100000009, this:0000000003070000, ip:127.0.0.1, port:65229, socket:00000000000004D4
+2026/11/29-19:17:52.586,PacketBufferHandler.cpp,139,(error),Session(100000009), Handshake decrypt failed, code 'plain' not acceptable
+2026/11/29-19:17:52.586,Session.cpp,771,(debug),[session], handle packet failed, id:100000009, this:0000000003070000
+2026/11/29-19:17:52.586,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.586,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x100000009, gateKey:0x0
+2026/11/29-19:17:52.586,Session.cpp,689,(debug),[session], close called; remove session, id:100000009, this:0000000003070000, state:0
+2026/11/29-19:17:52.586,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:100000009, session:0000000003070000
+2026/11/29-19:17:52.586,Port.cpp,648,(debug),[session], created, port-id:1, session-id:10000000a, session:0000000003072000
+2026/11/29-19:17:52.586,Session.cpp,471,(debug),[session], accepted from, port id: 1, session id:10000000a, this:0000000003072000, ip:127.0.0.1, port:65230, socket:00000000000004C8
+2026/11/29-19:17:52.586,PacketBufferHandler.cpp,156,(error),Session(10000000A), Handshake decrypt failed, error-code:7
+2026/11/29-19:17:52.586,Session.cpp,771,(debug),[session], handle packet failed, id:10000000a, this:0000000003072000
+2026/11/29-19:17:52.586,IoWorkerThread.cpp,109,(debug),[worker], event object handle failed, id: 1
+2026/11/29-19:17:52.586,Client.cpp,994,(debug),[client session handler], OnClose; not authed session:0x10000000A, gateKey:0x0
+2026/11/29-19:17:52.586,Session.cpp,689,(debug),[session], close called; remove session, id:10000000a, this:0000000003072000, state:0
+2026/11/29-19:17:52.586,Port.cpp,476,(debug),[session], removed, port-id:1, session-id:10000000a, session:0000000003072000
