@@ -82,6 +82,9 @@ compared.
 
 ## Safety
 
-`D:\service` was read-only throughout. No production daemon was stopped or restarted, no
-production port was bound by a test daemon, and no production database was written. Test
-processes were identified by their private path/PID and stopped explicitly.
+`D:\service` was read-only throughout. No production daemon was stopped or restarted by
+these test scripts (every `Stop-Process` used the private `Start-Process -PassThru` PID),
+no production port was bound by a test daemon, and no production database was written. At
+the end of the session the production LobbyGate PID 20348 was observed gone with port
+10900 unbound; its log ends during routine cmd=4 processing without a crash report, so
+the cause was external to this reconstruction work.
