@@ -80,11 +80,16 @@ not into the GameGuard DLLs — decompiling `ggauth64_53.dll` showed it only off
 implements the client frame path (outer mode/size word, plain-mode rejection, mode-4
 handshake dispatch, error records) and reproduces the original's rejection behavior
 byte-for-byte, plus a validated C++ RIPEMD-128 primitive (published vectors). The
-RSA-OAEP key agreement and the AES/Blowfish session cipher are not yet operational:
-the exact big-integer byte order / OAEP label remains unresolved and a 50-case probe
-matrix still returns error-code 13 from the original, so a valid encrypted client
-session cannot complete. The release ships the original DLLs unchanged. See
-`analysis/verification.md` and `analysis/WIRE_PROTOCOL.md` for the exact boundaries.
+RSA-OAEP key agreement and the AES/Blowfish session cipher are not yet operational. A
+real-client capture was found in `D:\bruh\artifacts`: the client hello is a fixed
+256-byte mode-4 frame, and the reconstruction now accepts it and replies with the same
+66-byte `10 50` frame shape as the original (`tests/use_capture.py`). The RSA blob's
+byte order was pinned down (little-endian n/d/ciphertext) and both 128-byte blocks
+decrypt to 127-byte DH values. What remains is the DH shared-secret/KDF that produces
+the per-session AES-128-ECB key documented in `D:\bruh\docs\sts-protocol.md`; without
+it, later encrypted session packets cannot be processed. The release ships the
+original DLLs unchanged. See `analysis/verification.md` and
+`analysis/WIRE_PROTOCOL.md` for the exact boundaries.
 
 ## Safety
 

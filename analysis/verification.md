@@ -13,6 +13,7 @@ client 13900, internal 23900, lobby-daemon 24801, alert 22122, worker-thread=1, 
 | LobbyDaemon hello on wire | `0a000100010032005c5d` (len=10, cmd=1, wid=1, ver=50, port=23900) | same (captured in `tests/orig_run/lobbyd_capture.log` for both runs) | match |
 | HelloOk parsing | `worldCount:1, enablePcCafeMileage:no, …` | same | match |
 | Listening ports while ready | 13900 (client only; internal 23900 is advertised, not bound) | 13900 | match |
+| Real-client hello replay | fixed 258-byte `40 40` frame from `D:\bruh\artifacts\gate_session_10900.log` | accepted, 66-byte `10 50` reply | `tests/use_capture.py` against both private copies: original `REPLY len 66 1050…`, reconstruction `REPLY len 66 1050…` (challenge bytes random per session) |
 | Client frame rejection | plain → `PacketBufferHandler.cpp,139`; mode≠4 → `,156` error 7; mode 4 bad ciphertext → `,156` error 13 | identical records and session teardown | `tests/diff_client.ps1`: all client-port error/teardown lines identical; only startup scheduling races remain |
 | RIPEMD-128 primitive | published vectors (`""`, `"abc"`) | `RIPEMD128 selftest: OK` | `analysis/ripemd_selftest.exe`, built from `src/BloodLib/Ripemd128.cpp` |
 | `config/*.xml` in release | production bytes | byte-identical copies | match |

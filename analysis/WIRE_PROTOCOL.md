@@ -82,3 +82,21 @@ Recovered client-side handlers (from `LobbyGatePacketHandler.cpp` log records):
 
 The reconstruction replies `04 00 02 00` to a plaintext hello with version 50 and
 implements these handlers on the plain frame layout.
+
+## Real-client capture (D:\bruh\artifacts)
+
+`gate_session_10900.log` / `gate_session_10900.bin` capture a MITM session against the
+original gate. The client hello is a **fixed 256-byte mode-4 frame** (`40 40` + 256 B);
+two captures 138 s apart have byte-identical hello bodies. The original answers with a
+66-byte `10 50` + 64-byte random challenge (`tests/use_capture.py` replays it).
+Subsequent packets use AES-128-ECB with a per-session 16-byte key
+(`gate_session_keys.bin`, key `68768c9815b2504b77784a114d28b015` in that capture) —
+see `D:\bruh\docs\sts-protocol.md`. The reconstruction now accepts the fixed hello
+and replies with a correctly shaped 66-byte `10 50` frame.
+
+Offline decryption of the captured hello with the recovered key blob works with
+`n = int.from_bytes(blob[4:132][::-1])`, `d = int.from_bytes(blob[136:264][::-1])`
+and little-endian ciphertext blocks: each 128-byte RSA block decrypts to a 127-byte
+positive integer (two DH values; see `tests/dump_hello_dec.py`). The remaining work is
+the DH shared-secret/KDF that turns those values and the server challenge into the
+AES session key.
