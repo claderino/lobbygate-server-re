@@ -1,0 +1,260 @@
+﻿29336: // ===== sub_2D730  FUN_7ff72eadd730  size=850 =====
+29337: 
+29338: /* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+29339: 
+29340: undefined8
+29341: FUN_7ff72eadd730(longlong param_1,int *param_2,ulonglong param_3,int param_4,longlong param_5,
+29342:                 int *param_6)
+29343: 
+29344: {
+29345:   uint uVar1;
+29346:   char cVar2;
+29347:   int iVar3;
+29348:   uint *puVar4;
+29349:   undefined1 *puVar5;
+29350:   undefined8 uVar6;
+29351:   int iVar7;
+29352:   longlong lVar8;
+29353:   undefined1 auStack_748 [32];
+29354:   int *local_728;
+29355:   int local_718 [2];
+29356:   longlong local_710;
+29357:   ulonglong local_708;
+29358:   undefined8 local_700;
+29359:   undefined4 local_6f8;
+29360:   uint local_6f4 [131];
+29361:   int local_4e8;
+29362:   int local_4e4;
+29363:   undefined1 local_4e0 [520];
+29364:   undefined4 local_2d8;
+29365:   undefined4 local_2d4;
+29366:   undefined1 local_2d0 [520];
+29367:   undefined1 local_c8 [128];
+29368:   ulonglong local_48;
+29369:   
+29370:   local_700 = 0xfffffffffffffffe;
+29371:   local_48 = DAT_7ff72eb13020 ^ (ulonglong)auStack_748;
+29372:   if ((param_4 % *(int *)(param_1 + 0x1c) == 0) &&
+29373:      (*(int *)(param_1 + 0x18) * (param_4 / *(int *)(param_1 + 0x1c)) <= *param_6)) {
+29374:     local_710 = param_5 + *param_6;
+29375:     local_6f8 = 1;
+29376:     local_6f4[0] = 1;
+29377:     local_708 = (longlong)param_4 + param_3;
+29378:     FUN_7ff72eae9fbc(local_6f4 + 1,0,0x200);
+29379:     local_4e8 = 1;
+29380:     local_4e4 = 1;
+29381:     FUN_7ff72eae9fbc(local_4e0,0,0x200);
+29382:     *param_6 = 0;
+29383:     if (param_3 < (longlong)param_4 + param_3) {
+29384:       do {
+29385:         uVar1 = *(uint *)(param_1 + 0x1c);
+29386:         if (((param_3 != 0) && (-1 < (int)uVar1)) && (uVar1 < 0x201)) {
+29387:           FUN_7ff72eae9fbc(local_6f4 + 1,0,0x200);
+29388:           local_6f8 = 1;
+29389:           FUN_7ff72eae9fb6(local_6f4 + 1,param_3,(longlong)(int)uVar1);
+29390:           iVar3 = (int)(uVar1 * 8 + 0x18) >> 5;
+29391:           iVar7 = 0x20;
+29392:           local_6f4[0] = iVar3 << 5;
+29393:           iVar3 = iVar3 + -1;
+29394:           lVar8 = (longlong)iVar3;
+29395:           if (-1 < iVar3) {
+29396:             do {
+29397:               if (iVar7 != 0x20) break;
+29398:               iVar7 = 0;
+29399:               puVar4 = &DAT_7ff72eaf5670;
+29400:               do {
+29401:                 if ((*puVar4 & local_6f4[lVar8 + 1]) != 0) break;
+29402:                 iVar7 = iVar7 + 1;
+29403:                 puVar4 = puVar4 + 1;
+29404:               } while ((longlong)puVar4 < 0x7ff72eaf56f0);
+29405:               local_6f4[0] = local_6f4[0] - iVar7;
+29406:               lVar8 = lVar8 + -1;
+29407:             } while (-1 < lVar8);
+29408:           }
+29409:           if (local_6f4[0] == 0) {
+29410:             local_6f4[0] = 1;
+29411:             local_6f8 = 1;
+29412:           }
+29413:         }
+29414:         if ((int)(*(int *)(param_1 + 0x394) + 0x1fU & 0xffffffe0) < 0x801) {
+29415:           if ((param_2[1] == 0) || (*param_2 != -1)) {
+29416:             FUN_7ff72eae2fd0(&local_4e8,&local_6f8,param_2,param_1 + 0x390);
+29417:           }
+29418:           else {
+29419:             local_2d8 = 1;
+29420:             local_2d4 = 1;
+29421:             FUN_7ff72eae9fbc(local_2d0,0,0x200);
+29422:             FUN_7ff72eae0b90(&local_2d8,&local_6f8,param_1 + 0x390);
+29423:             *param_2 = -*param_2;
+29424:             FUN_7ff72eae2fd0(&local_4e8,&local_6f8,param_2,param_1 + 0x390);
+29425:             if (param_2 != &local_4e8) {
+29426:               *param_2 = -*param_2;
+29427:             }
+29428:           }
+29429:         }
+29430:         iVar3 = local_4e4 + 7 >> 3;
+29431:         if (iVar3 < 0x81) {
+29432:           FUN_7ff72eae9fb6(local_c8,local_4e0,(longlong)iVar3);
+29433:         }
+29434:         else {
+29435:           iVar3 = 0;
+29436:         }
+29437:         if (iVar3 < *(int *)(param_1 + 0x1c)) {
+29438:           iVar7 = *(int *)(param_1 + 0x1c);
+29439:           puVar5 = local_c8 + iVar3;
+29440:           do {
+29441:             *puVar5 = 0;
+29442:             iVar3 = iVar3 + 1;
+29443:             puVar5 = puVar5 + 1;
+29444:           } while (iVar3 < iVar7);
+29445:         }
+29446:         local_718[0] = (int)local_710 - (int)param_5;
+29447:         local_728 = local_718;
+29448:         cVar2 = (**(code **)(*(longlong *)(param_1 + 0x10) + 0x18))
+29449:                           ((longlong *)(param_1 + 0x10),local_c8,iVar3,param_5);
+29450:         if (cVar2 == '\0') {
+29451:           *(undefined4 *)(param_1 + 8) = 0x11;
+29452:           goto LAB_7ff72eadda56;
+29453:         }
+29454:         *param_6 = *param_6 + local_718[0];
+29455:         param_5 = param_5 + local_718[0];
+29456:         param_3 = param_3 + (longlong)*(int *)(param_1 + 0x1c);
+29457:       } while (param_3 < local_708);
+29458:     }
+29459:     *(undefined4 *)(param_1 + 8) = 0;
+29460:     uVar6 = 1;
+29461:   }
+29462:   else {
+29463:     *(undefined4 *)(param_1 + 8) = 4;
+29464: LAB_7ff72eadda56:
+29465:     uVar6 = 0;
+29466:   }
+29467:   return uVar6;
+29468: }
+29469: 
+29470: 
+29471: 
+29472: // ===== sub_2DA90  FUN_7ff72eadda90  size=166 =====
+29473: 
+29474: undefined8 * FUN_7ff72eadda90(undefined8 *param_1)
+29475: 
+29476: {
+29477:   *param_1 = RsaPublic::vftable;
+29478:   FUN_7ff72eae9fbc(param_1 + 0x73,0,0x200);
+29479:   FUN_7ff72eae9fbc(param_1 + 0x32,0,0x200);
+29480:   FUN_7ff72eae9fbc(param_1 + 0x10,0,0x100);
+29481:   *(undefined4 *)(param_1 + 0x30) = 0;
+29482:   *(undefined8 *)((longlong)param_1 + 0x34) = 0;
+29483:   *(undefined8 *)((longlong)param_1 + 0x3c) = 0;
+29484:   *(undefined8 *)((longlong)param_1 + 0x44) = 0;
+29485:   *(undefined8 *)((longlong)param_1 + 0x4c) = 0;
+29486:   *(undefined8 *)((longlong)param_1 + 0x54) = 0;
+29487:   *(undefined8 *)((longlong)param_1 + 0x5c) = 0;
+29488:   *(undefined8 *)((longlong)param_1 + 100) = 0;
+29489:   *(undefined8 *)((longlong)param_1 + 0x6c) = 0;
+29490:   *(undefined4 *)(param_1 + 6) = 0;
+29491:   param_1[0xf] = 0;
+29492:   param_1[4] = Ripemd128::vftable;
+29493:   param_1[3] = 0;
+29494:   param_1[2] = CryptoEncoder::vftable;
+29495:   return param_1;
+29496: }
+29497: 
+29498: 
+29499: 
+29500: // ===== sub_2DB40  FUN_7ff72eaddb40  size=163 =====
+29501: 
+29502: void FUN_7ff72eaddb40(undefined8 *param_1)
+29503: 
+29504: {
+29505:   *param_1 = RsaPublic::vftable;
+29506:   FUN_7ff72eae9fbc(param_1 + 0x73,0,0x200);
+29507:   FUN_7ff72eae9fbc(param_1 + 0x32,0,0x200);
+29508:   FUN_7ff72eae9fbc(param_1 + 0x10,0,0x100);
+29509:   *(undefined4 *)(param_1 + 0x30) = 0;
+29510:   *(undefined8 *)((longlong)param_1 + 0x34) = 0;
+29511:   *(undefined8 *)((longlong)param_1 + 0x3c) = 0;
+29512:   *(undefined8 *)((longlong)param_1 + 0x44) = 0;
+29513:   *(undefined8 *)((longlong)param_1 + 0x4c) = 0;
+29514:   *(undefined8 *)((longlong)param_1 + 0x54) = 0;
+29515:   *(undefined8 *)((longlong)param_1 + 0x5c) = 0;
+29516:   *(undefined8 *)((longlong)param_1 + 100) = 0;
+29517:   *(undefined8 *)((longlong)param_1 + 0x6c) = 0;
+29518:   *(undefined4 *)(param_1 + 6) = 0;
+29519:   param_1[0xf] = 0;
+29520:   param_1[4] = Ripemd128::vftable;
+29521:   param_1[3] = 0;
+29522:   param_1[2] = CryptoEncoder::vftable;
+29523:   return;
+29524: }
+29525: 
+29526: 
+29527: 
+29528: // ===== sub_2DBF0  FUN_7ff72eaddbf0  size=202 =====
+29529: 
+29530: undefined1 FUN_7ff72eaddbf0(longlong param_1,undefined4 *param_2,int param_3,uint param_4)
+29531: 
+29532: {
+29533:   char cVar1;
+29534:   uint uVar2;
+29535:   uint uVar3;
+29536:   
+29537:   uVar3 = param_4;
+29538:   if (param_4 == 0) {
+29539:     uVar3 = 0x200;
+29540:   }
+29541:   if (param_4 - 0x40 < 0x3c1) {
+29542:     uVar2 = param_4 & 0x8000003f;
+29543:     if ((int)uVar2 < 0) {
+29544:       uVar2 = (uVar2 - 1 | 0xffffffc0) + 1;
+29545:     }
+29546:     if (((uVar2 == 0) && (param_2 != (undefined4 *)0x0)) && (((int)(uVar3 + 7) >> 3) + 4 <= param_3)
+29547:        ) {
+29548:       cVar1 = (**(code **)(*(longlong *)(param_1 + 0x10) + 8))(param_1 + 0x10,param_4);
+29549:       if (cVar1 == '\0') {
+29550:         *(undefined4 *)(param_1 + 8) = 6;
+29551:         return 0;
+29552:       }
+29553:       cVar1 = FUN_7ff72eae0a00(param_1 + 0x390,param_2 + 1,*param_2);
+29554:       if (cVar1 == '\0') {
+29555:         *(undefined4 *)(param_1 + 8) = 5;
+29556:         return 0;
+29557:       }
+29558:       *(undefined4 *)(param_1 + 8) = 0;
+29559:       return 1;
+29560:     }
+29561:   }
+29562:   *(undefined4 *)(param_1 + 8) = 3;
+29563:   return 0;
+29564: }
+29565: 
+29566: 
+29567: 
+29568: // ===== sub_2DCC0  FUN_7ff72eaddcc0  size=94 =====
+29569: 
+29570: ulonglong FUN_7ff72eaddcc0(longlong param_1,longlong param_2,undefined4 param_3,longlong param_4,
+29571:                           longlong param_5)
+29572: 
+29573: {
+29574:   ulonglong in_RAX;
+29575:   ulonglong uVar1;
+29576:   
+29577:   if (*(int *)(param_1 + 0x1c) < 1) {
+29578:     *(undefined4 *)(param_1 + 8) = 8;
+29579:     return in_RAX & 0xffffffffffffff00;
+29580:   }
+29581:   if (((param_2 == 0) || (param_4 == 0)) || (in_RAX = 0, param_5 == 0)) {
+29582:     *(undefined4 *)(param_1 + 8) = 3;
+29583:     return in_RAX & 0xffffffffffffff00;
+29584:   }
+29585:   uVar1 = FUN_7ff72eadd3b0(param_1,param_1 + 0x188,param_2,param_3,param_4,param_5);
+29586:   return uVar1;
+29587: }
+29588: 
+29589: 
+29590: 
+29591: // ===== sub_2DD20  FUN_7ff72eaddd20  size=94 =====
+29592: 
+29593: ulonglong FUN_7ff72eaddd20(longlong param_1,longlong param_2,undefined4 param_3,longlong param_4,
+29594:                           longlong param_5)
+29595: 

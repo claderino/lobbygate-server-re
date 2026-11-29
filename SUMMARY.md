@@ -74,15 +74,17 @@ mode (framework behaviour identical to the original).
 ## Scope decision
 
 The client protocol's cipher objects are compiled into `LobbyGate.exe` itself (RTTI:
-`RsaPublic`/`RsaPrivate`/`OaepEncoder`/`Ripemd128`/`Aes128`/`Blowfish`), not into the
-GameGuard DLLs — decompiling `ggauth64_53.dll` showed it only offers
+`RsaPublic`/`RsaPrivate`/`CryptoEncoder`/`OaepEncoder`/`Ripemd128`/`Aes128`/`Blowfish`),
+not into the GameGuard DLLs — decompiling `ggauth64_53.dll` showed it only offers
 `InitCSAuth3`/`DecryptHackData`, unrelated to the packet cipher. The reconstruction now
 implements the client frame path (outer mode/size word, plain-mode rejection, mode-4
 handshake dispatch, error records) and reproduces the original's rejection behavior
-byte-for-byte; the RSA-OAEP key agreement and the AES/Blowfish session cipher are not
-implemented, so a valid encrypted client session cannot yet complete. The release ships
-the original DLLs unchanged. See `analysis/verification.md` and
-`analysis/WIRE_PROTOCOL.md` for the exact boundaries.
+byte-for-byte, plus a validated C++ RIPEMD-128 primitive (published vectors). The
+RSA-OAEP key agreement and the AES/Blowfish session cipher are not yet operational:
+the exact big-integer byte order / OAEP label remains unresolved and a 50-case probe
+matrix still returns error-code 13 from the original, so a valid encrypted client
+session cannot complete. The release ships the original DLLs unchanged. See
+`analysis/verification.md` and `analysis/WIRE_PROTOCOL.md` for the exact boundaries.
 
 ## Safety
 

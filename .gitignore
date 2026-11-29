@@ -21,3 +21,6 @@ __pycache__/
 *.pyc
 *.tmp
 *.dmp
+analysis/ripemd_selftest.exe
+analysis/ripemd_selftest.obj
+analysis/ripemd128_selftest.obj

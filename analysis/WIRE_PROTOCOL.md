@@ -45,11 +45,25 @@ nibble must be 8..11. The decrypted packet is `[u16 size][u16 cmd][fields...]`.
 
 The crypto is compiled into `LobbyGate.exe` itself, not into the GameGuard DLLs:
 RTTI/vtables recovered from the unpacked image include `RsaPublic` (vtable RVA 0x59868),
-`RsaPrivate` (0x598B8), `OaepEncoder` (0x59A08), `Ripemd128` (0x59AA0), `Aes128`
-(0x59928) and `Blowfish` (0x59A58). The 264-byte RSA private-key blob is at RVA
-0x45770: `u32 128 || n(128) || u32 128 || d(128)`, and the public exponent is
-0x10001 (RsaPublic constructor, RVA 0x2DD80). `HandshakePacketCrypt::Decrypt` calls
-`RsaPrivate` slot 7 (RVA 0x2E010) on the 128-byte ciphertext.
+`RsaPrivate` (0x598B8), `CryptoEncoder` (0x59A08), `OaepEncoder` (0x59A30), `Ripemd128`
+(0x59AA0), `Aes128` (0x59928) and `Blowfish` (0x59A58). The 264-byte RSA private-key
+blob is at RVA 0x45770: `u32 128 || n(128) || u32 128 || d(128)`, and the public exponent
+is 0x10001 (RsaPublic constructor, RVA 0x2DD80). `HandshakePacketCrypt::Decrypt`
+(RVA 0x2C710) calls `RsaPrivate` slot 7 (RVA 0x2E010) on the 128-byte ciphertext.
+
+`CryptoEncoder::Encode` (RVA 0x355A0) and `Decode` (0x35810) are standard OAEP with a
+16-byte hash (RIPEMD-128): `EM = 00 || maskedSeed(16) || maskedDB(111)`,
+`DB = RIPEMD128(label) || PS || 01 || M`, MGF1-RIPEMD128. `Ripemd128` was ported from
+the authors' reference `rmd128.c` into `src/BloodLib/Ripemd128.cpp` and passes the
+published vectors (`""` = `cdf26213a150dc3ecb610f18f6b38b46`, `"abc"` =
+`c14a12199c66e4ba84636b0f69144c77`), verified by `analysis/ripemd_selftest.exe`.
+
+The remaining unknown is the exact big-integer byte order / OAEP label used by the
+RSA private-key object: a 50-case probe matrix (`tests/probe_oaep_full.py`) over
+big/little/dword-swapped modulus and encoded-message orders, exponents
+{0x10001, 232} and labels {empty, 16 zero bytes} still yields error-code 13 from the
+original. That is the next item to pin down before a valid encrypted hello can be
+produced.
 
 The cmd=1 hello decomposes with format `hhb` — command, `u16 version (=50)`, `u16
 byte-count + handshake bytes`. Invalid versions log

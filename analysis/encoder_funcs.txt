@@ -1,0 +1,426 @@
+﻿=== sub_35470 ===
+// ===== sub_35470  FUN_7ff72eae5470  size=24 =====
+
+void FUN_7ff72eae5470(void)
+
+{
+  FUN_7ff72eae5810();
+  return;
+}
+
+
+
+// ===== sub_35490  FUN_7ff72eae5490  size=112 =====
+
+undefined8 * FUN_7ff72eae5490(undefined8 *param_1)
+
+{
+  FUN_7ff72eae9fbc(param_1 + 0xe,0,0x100);
+  *(undefined4 *)(param_1 + 0x2e) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x24) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x2c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x34) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x3c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x44) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x4c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x54) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x5c) = 0;
+  *(undefined4 *)(param_1 + 4) = 0;
+  param_1[0xd] = 0;
+  param_1[2] = Ripemd128::vftable;
+  param_1[1] = 0;
+  *param_1 = CryptoEncoder::vftable;
+  return param_1;
+}
+
+
+
+// ===== sub_35500  FUN_7ff72eae5500  size=158 =====
+
+bool FUN_7ff72eae5500(longlong param_1,int param_2)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  uint uVar3;
+  
+  plVar1 = (longlong *)(param_1 + 0x10);
+  uVar3 = (param_2 + 7 >> 3) + 3U & 0xfffffffc;
+  iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+  if (iVar2 * 2 + 2 <= (int)uVar3) {
+    *(uint *)(param_1 + 0xc) = uVar3;
+    *(uint *)(param_1 + 8) = uVar3 + iVar2 * -2 + -2;
+    iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+    uVar3 = (uVar3 - iVar2) - 1;
+    *(uint *)(param_1 + 0x170) = uVar3;
+    if ((uVar3 < 0x101) && (plVar1 != (longlong *)0x0)) {
+      *(longlong **)(param_1 + 0x68) = plVar1;
+      uVar3 = (**(code **)(*plVar1 + 8))(plVar1);
+      *(uint *)(param_1 + 0x20) = uVar3;
+      return uVar3 < 0x41;
+    }
+  }
+  return false;
+}
+
+
+
+// ===== sub_355A0  FUN_7ff72eae55a0  size=623 =====
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+=== sub_35440 ===
+// ===== sub_35440  FUN_7ff72eae5440  size=45 =====
+
+void FUN_7ff72eae5440(void)
+
+{
+  FUN_7ff72eae55a0();
+  return;
+}
+
+
+
+// ===== sub_35470  FUN_7ff72eae5470  size=24 =====
+
+void FUN_7ff72eae5470(void)
+
+{
+  FUN_7ff72eae5810();
+  return;
+}
+
+
+
+// ===== sub_35490  FUN_7ff72eae5490  size=112 =====
+
+undefined8 * FUN_7ff72eae5490(undefined8 *param_1)
+
+{
+  FUN_7ff72eae9fbc(param_1 + 0xe,0,0x100);
+  *(undefined4 *)(param_1 + 0x2e) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x24) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x2c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x34) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x3c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x44) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x4c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x54) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x5c) = 0;
+  *(undefined4 *)(param_1 + 4) = 0;
+  param_1[0xd] = 0;
+  param_1[2] = Ripemd128::vftable;
+  param_1[1] = 0;
+  *param_1 = CryptoEncoder::vftable;
+  return param_1;
+}
+
+
+
+// ===== sub_35500  FUN_7ff72eae5500  size=158 =====
+
+bool FUN_7ff72eae5500(longlong param_1,int param_2)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  uint uVar3;
+  
+  plVar1 = (longlong *)(param_1 + 0x10);
+  uVar3 = (param_2 + 7 >> 3) + 3U & 0xfffffffc;
+  iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+  if (iVar2 * 2 + 2 <= (int)uVar3) {
+    *(uint *)(param_1 + 0xc) = uVar3;
+    *(uint *)(param_1 + 8) = uVar3 + iVar2 * -2 + -2;
+    iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+    uVar3 = (uVar3 - iVar2) - 1;
+    *(uint *)(param_1 + 0x170) = uVar3;
+    if ((uVar3 < 0x101) && (plVar1 != (longlong *)0x0)) {
+      *(longlong **)(param_1 + 0x68) = plVar1;
+      uVar3 = (**(code **)(*plVar1 + 8))(plVar1);
+      *(uint *)(param_1 + 0x20) = uVar3;
+      return uVar3 < 0x41;
+=== sub_35490 ===
+// ===== sub_35490  FUN_7ff72eae5490  size=112 =====
+
+undefined8 * FUN_7ff72eae5490(undefined8 *param_1)
+
+{
+  FUN_7ff72eae9fbc(param_1 + 0xe,0,0x100);
+  *(undefined4 *)(param_1 + 0x2e) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x24) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x2c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x34) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x3c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x44) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x4c) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x54) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x5c) = 0;
+  *(undefined4 *)(param_1 + 4) = 0;
+  param_1[0xd] = 0;
+  param_1[2] = Ripemd128::vftable;
+  param_1[1] = 0;
+  *param_1 = CryptoEncoder::vftable;
+  return param_1;
+}
+
+
+
+// ===== sub_35500  FUN_7ff72eae5500  size=158 =====
+
+bool FUN_7ff72eae5500(longlong param_1,int param_2)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  uint uVar3;
+  
+  plVar1 = (longlong *)(param_1 + 0x10);
+  uVar3 = (param_2 + 7 >> 3) + 3U & 0xfffffffc;
+  iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+  if (iVar2 * 2 + 2 <= (int)uVar3) {
+    *(uint *)(param_1 + 0xc) = uVar3;
+    *(uint *)(param_1 + 8) = uVar3 + iVar2 * -2 + -2;
+    iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+    uVar3 = (uVar3 - iVar2) - 1;
+    *(uint *)(param_1 + 0x170) = uVar3;
+    if ((uVar3 < 0x101) && (plVar1 != (longlong *)0x0)) {
+      *(longlong **)(param_1 + 0x68) = plVar1;
+      uVar3 = (**(code **)(*plVar1 + 8))(plVar1);
+      *(uint *)(param_1 + 0x20) = uVar3;
+      return uVar3 < 0x41;
+    }
+  }
+  return false;
+}
+
+
+
+// ===== sub_355A0  FUN_7ff72eae55a0  size=623 =====
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8
+FUN_7ff72eae55a0(longlong param_1,longlong param_2,int param_3,undefined1 *param_4,int *param_5,
+                undefined *param_6,undefined4 param_7)
+
+{
+  undefined1 *puVar1;
+  byte bVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+=== sub_35500 ===
+// ===== sub_35500  FUN_7ff72eae5500  size=158 =====
+
+bool FUN_7ff72eae5500(longlong param_1,int param_2)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  uint uVar3;
+  
+  plVar1 = (longlong *)(param_1 + 0x10);
+  uVar3 = (param_2 + 7 >> 3) + 3U & 0xfffffffc;
+  iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+  if (iVar2 * 2 + 2 <= (int)uVar3) {
+    *(uint *)(param_1 + 0xc) = uVar3;
+    *(uint *)(param_1 + 8) = uVar3 + iVar2 * -2 + -2;
+    iVar2 = (**(code **)(*plVar1 + 8))(plVar1);
+    uVar3 = (uVar3 - iVar2) - 1;
+    *(uint *)(param_1 + 0x170) = uVar3;
+    if ((uVar3 < 0x101) && (plVar1 != (longlong *)0x0)) {
+      *(longlong **)(param_1 + 0x68) = plVar1;
+      uVar3 = (**(code **)(*plVar1 + 8))(plVar1);
+      *(uint *)(param_1 + 0x20) = uVar3;
+      return uVar3 < 0x41;
+    }
+  }
+  return false;
+}
+
+
+
+// ===== sub_355A0  FUN_7ff72eae55a0  size=623 =====
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8
+FUN_7ff72eae55a0(longlong param_1,longlong param_2,int param_3,undefined1 *param_4,int *param_5,
+                undefined *param_6,undefined4 param_7)
+
+{
+  undefined1 *puVar1;
+  byte bVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined8 uVar7;
+  undefined *puVar8;
+  byte *pbVar9;
+  int iVar10;
+  byte *pbVar11;
+  byte *pbVar12;
+  undefined1 auStack_b8 [32];
+  undefined4 *local_98;
+  undefined4 local_88;
+  int local_84;
+  undefined *local_80;
+  undefined1 *local_78;
+  longlong local_70;
+  byte local_68 [16];
+  ulonglong local_58;
+  
+  local_58 = DAT_7ff72eb13020 ^ (ulonglong)auStack_b8;
+  local_80 = param_6;
+  if ((((param_2 == 0) || (*(int *)(param_1 + 8) < param_3)) || (param_4 == (undefined1 *)0x0)) ||
+     ((param_5 == (int *)0x0 || (iVar10 = *(int *)(param_1 + 0xc), *param_5 < iVar10)))) {
+    uVar7 = 0;
+  }
+  else {
+    local_84 = param_3;
+    local_70 = param_2;
+=== sub_35250 ===
+// ===== sub_35250  FUN_7ff72eae5250  size=20 =====
+
+undefined8 * FUN_7ff72eae5250(undefined8 *param_1)
+
+{
+  *param_1 = CryptoEncoder::vftable;
+  param_1[1] = 0;
+  return param_1;
+}
+
+
+
+// ===== sub_35270  FUN_7ff72eae5270  size=227 =====
+
+void FUN_7ff72eae5270(longlong param_1,int param_2,uint *param_3,int param_4)
+
+{
+  byte bVar1;
+  byte bVar2;
+  uint *puVar3;
+  uint uVar4;
+  longlong lVar5;
+  uint uVar6;
+  int iVar7;
+  int iVar8;
+  
+  lVar5 = (longlong)param_2;
+  if (lVar5 < param_4) {
+    FUN_7ff72eae9fbc(lVar5 + (longlong)param_3,0,param_4 - lVar5);
+  }
+  iVar7 = 0;
+  iVar8 = 0;
+  if (0 < param_2) {
+    puVar3 = param_3;
+    do {
+      uVar4 = 0;
+      uVar6 = 0;
+      lVar5 = 0;
+      bVar2 = 0x18;
+      do {
+        if (param_2 <= (int)(uVar6 + iVar8)) break;
+        uVar6 = uVar6 + 1;
+        lVar5 = lVar5 + 1;
+        bVar1 = bVar2 & 0x1f;
+        bVar2 = bVar2 - 8;
+        uVar4 = uVar4 | (uint)*(byte *)((longlong)puVar3 +
+                                       lVar5 + (param_1 - (longlong)param_3) + -1) << bVar1;
+      } while (uVar6 < 4);
+      iVar8 = iVar8 + 4;
+      *puVar3 = uVar4;
+      puVar3 = puVar3 + 1;
+    } while (iVar8 < param_2);
+  }
+  param_4 = param_4 + -4;
+  if (0 < param_4) {
+    puVar3 = (uint *)((longlong)param_4 + (longlong)param_3);
+    do {
+      uVar4 = *param_3;
+      iVar7 = iVar7 + 4;
+      *param_3 = *puVar3;
+      param_4 = param_4 + -4;
+      *puVar3 = uVar4;
+      puVar3 = puVar3 + -1;
+      param_3 = param_3 + 1;
+    } while (iVar7 < param_4);
+  }
+  return;
+}
+
+
+=== sub_38300 ===
+// ===== sub_38300  FUN_7ff72eae8300  size=180 =====
+
+undefined8 FUN_7ff72eae8300(longlong param_1,longlong param_2,int param_3,byte *param_4)
+
+{
+  char cVar1;
+  char *pcVar2;
+  int iVar3;
+  byte *pbVar4;
+  undefined4 local_res18 [4];
+  
+  if (param_3 != 0) {
+    pbVar4 = param_4;
+    do {
+      if (*(int *)(param_1 + 0x14) == *(int *)(param_1 + 0x10)) {
+        iVar3 = 0;
+        if (0 < *(int *)(param_1 + 0x10)) {
+          pcVar2 = (char *)(param_1 + 0x18);
+          do {
+            *pcVar2 = *pcVar2 + '\x01';
+            if (*pcVar2 != '\0') break;
+            iVar3 = iVar3 + 1;
+            pcVar2 = pcVar2 + 1;
+          } while (iVar3 < *(int *)(param_1 + 0x10));
+        }
+        local_res18[0] = 0x20;
+        cVar1 = (**(code **)(**(longlong **)(param_1 + 8) + 0x30))
+                          (*(longlong **)(param_1 + 8),param_1 + 0x18,
+                           *(undefined4 *)(param_1 + 0x10),param_1 + 0x38,local_res18);
+        if (cVar1 == '\0') {
+          return 0;
+        }
+        *(undefined4 *)(param_1 + 0x14) = 0;
+      }
+      *pbVar4 = *(byte *)((longlong)*(int *)(param_1 + 0x14) + 0x38 + param_1) ^
+                pbVar4[param_2 - (longlong)param_4];
+      *(int *)(param_1 + 0x14) = *(int *)(param_1 + 0x14) + 1;
+      param_3 = param_3 + -1;
+      pbVar4 = pbVar4 + 1;
+    } while (param_3 != 0);
+  }
+  return 1;
+}
+
+
+
+// ===== sub_383C0  FUN_7ff72eae83c0  size=26 =====
+
+void FUN_7ff72eae83c0(longlong *param_1)
+
+{
+  (**(code **)(*param_1 + 0x10))();
+  return;
+}
+
+
+
+// ===== sub_383E0  FUN_7ff72eae83e0  size=3596 =====
+
+void FUN_7ff72eae83e0(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
