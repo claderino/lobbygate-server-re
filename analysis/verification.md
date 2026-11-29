@@ -34,6 +34,11 @@ levels, tags and all message text are compared verbatim.
 
 ## Commands used (evidence)
 
+An oracle attempt (`analysis/rebuild_pe.py` -> `LobbyGate.oracle.dll`) was built
+successfully but `LoadLibrary`/`ctypes.CDLL` rejects it with Win32 error 487 — the same
+failure occurs with the sibling module's previously built oracle, so direct calls into
+the original crypto functions could not be used here.
+
 ```
 python analysis/pe_triage.py
 python analysis/dump_process.py <private_pid> analysis/mem

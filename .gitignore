@@ -24,3 +24,5 @@ __pycache__/
 analysis/ripemd_selftest.exe
 analysis/ripemd_selftest.obj
 analysis/ripemd128_selftest.obj
+analysis/LobbyGate.oracle*.dll
+analysis/LobbyGate.unpacked.exe
